@@ -1,16 +1,17 @@
 "use client";
 import React, { useState } from "react";
+import Link from "next/link";
 
 function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
   return (
-    <nav className="bg-white border-b border-gray-200 dark:bg-gray-900 dark:border-gray-700">
+    <nav className="fixed top-0 left-0 w-full z-50 bg-white border-b border-gray-200 dark:bg-gray-900 dark:border-gray-700">
       <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
         {/* Logo / Brand */}
         <a
-          href="#"
+          href="/#home"
           className="text-2xl font-bold text-gray-800 dark:text-white"
         >
           PawHub{" "}
@@ -41,7 +42,7 @@ function Navbar() {
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 strokeWidth="2"
-                d="M1 1h12M1 5h12M1 9h12"
+                d="M19 9l-7 7-7-7"
               />
             ) : (
               <path
@@ -63,7 +64,7 @@ function Navbar() {
           <ul className="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 font-medium">
             <li>
               <a
-                href="#"
+                href="/#home"
                 className="block py-2 px-3 text-gray-900 hover:text-blue-600 dark:text-white dark:hover:text-blue-400"
               >
                 Home
@@ -102,10 +103,10 @@ function Navbar() {
                     Dashboard
                   </a>
                   <a
-                    href="#"
+                    href="/pets"
                     className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700"
                   >
-                    Settings
+                    Pets
                   </a>
                   <a
                     href="#"
@@ -119,7 +120,7 @@ function Navbar() {
 
             <li>
               <a
-                href="#"
+                href="/#services"
                 className="block py-2 px-3 text-gray-900 hover:text-blue-600 dark:text-white dark:hover:text-blue-400"
               >
                 Services
@@ -127,15 +128,15 @@ function Navbar() {
             </li>
             <li>
               <a
-                href="#"
+                href="/#aboutus"
                 className="block py-2 px-3 text-gray-900 hover:text-blue-600 dark:text-white dark:hover:text-blue-400"
               >
-                Pricing
+                About Us
               </a>
             </li>
             <li>
               <a
-                href="#"
+                href="/#contact"
                 className="block py-2 px-3 text-gray-900 hover:text-blue-600 dark:text-white dark:hover:text-blue-400"
               >
                 Contact
