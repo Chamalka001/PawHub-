@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import PetsTable from "./petstable";
+import { ToastContainer, toast } from 'react-toastify';
 
 function petsform() {
   const [formData, setFormData] = useState({
@@ -27,9 +28,24 @@ function petsform() {
     });
   };
 
+  const onSubmitHandler = async (e) => {
+    e.preventDefault();
+
+    try {
+      //api code
+
+
+      toast.success('Success')
+      
+    } catch (error) {
+      toast.error('Error')
+    }
+  }
+
   return (
     <>
-      <form className="space-y-4">
+    <ToastContainer />
+      <form onSubmit={onSubmitHandler} className="space-y-4">
         <input
           type="text"
           name="name"
